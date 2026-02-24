@@ -34,7 +34,7 @@ Creates `books_{search_term}.csv` with columns:
 ![Sample CSV Output](images/sample_output.png)
 
 **Example data (60 books across 3 pages):**
-- Price range: $1.25 - $57.00
+- Price range: $1.65 - $61.56 at 24 Feb 11:04 am
 - Real-time market pricing
 
 ## Key Implementation Details
